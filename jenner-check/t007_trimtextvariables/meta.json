@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_trimtextvariables",
+  "source_file": "OnCoreMacros.sas (macro TrimTextVariables)",
+  "source_blob_sha": "7b4d1904af560e472a2697966d92a5f11efef171",
+  "source_commit": "e10c73eb347fa664f4d929068121a96dadc284a1",
+  "notes": "TrimTextVariables dynamically computes the max observed length of each character variable (via PROC CONTENTS + generated LENGTH/FORMAT code) and rewrites the dataset in place; caller shrinks two $200 columns down to their observed max width (4 chars)."
+}

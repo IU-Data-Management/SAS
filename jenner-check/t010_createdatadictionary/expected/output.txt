@@ -1,0 +1,44 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Library: TEMPLIB
+Datasets: 2
+
+Directory Listing:
+
+Member Name
+--------------------
+DEMOG
+LABS
+
+--- Dataset: DEMOG ---
+Observations: 2
+Variables: 3
+
+  #  Variable              Type    Len
+---  --------------------  ----  -----
+  1  age                    Num      8
+  2  site                  Char      8
+  3  subject_id            Char     10
+
+--- Dataset: LABS ---
+Observations: 2
+Variables: 2
+
+  #  Variable              Type    Len
+---  --------------------  ----  -----
+  1  glucose                Num      8
+  2  subject_id            Char     10
+
+-------------------------------------------------------------------------------
+
+
+DOMAIN    VARIABLE                  TYPE  LENGTH  FORMAT  INFORMAT              LABEL  NOTES
+------  ----------  --------------------  ------  ------  --------  -----------------  -----
+DEMOG   age         Numeric                    8                    Age at enrollment
+DEMOG   site        Charact                    8
+DEMOG   subject_id  Charact                   10                    Subject ID
+LABS    glucose     Numeric                    8                    Fasting glucose
+LABS    subject_id  Charact                   10                    Subject ID
+

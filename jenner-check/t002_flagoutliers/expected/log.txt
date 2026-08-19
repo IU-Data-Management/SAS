@@ -1,0 +1,19 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA labresults
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote labresults (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Records from Dataset labresults with glucose outside 1.5 standard deviation(s) from the mean.
+NOTE: Option TITLE2 changed to (Grouped by site).
+NOTE: PROC SQL 
+
+NOTE: Table outliers_out created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=outliers_out
+
+NOTE: PROC PRINT completed: 2 observations printed, 6 variables

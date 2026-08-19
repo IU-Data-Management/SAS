@@ -1,0 +1,28 @@
+{
+  "_captured_at": "2026-08-19T03:49:12Z",
+  "_captured_run_id": "r_eb8a5a1c32a5475d852eebd8d26cf4ca",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Exported 5 rows to ./dd_out.csv.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": [
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "File DD1.DATA does not exist.",
+      "File DD2.DATA does not exist.",
+      "File DD3.DATA does not exist.",
+      "File DD4.DATA does not exist.",
+      "File FMTOPTS1.DATA does not exist.",
+      "File FMTOPTS2.DATA does not exist.",
+      "File FMTOPTS3.DATA does not exist.",
+      "File FMTOPTS4.DATA does not exist.",
+      "File FORMATS.DATA does not exist.",
+      "File FORMATS1.DATA does not exist."
+    ]
+  }
+}

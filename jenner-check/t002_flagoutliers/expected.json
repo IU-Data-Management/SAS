@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-19T03:48:24Z",
+  "_captured_run_id": "r_47ed178ede744273ba936a3c245cee76",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table outliers_out created.",
+    "NOTE: PROC PRINT completed: 2 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,8 @@
+
+       NAME  TYPE  LENGTH
+-----------  ----  ------
+Computer        2       1
+CreatedTime     1       8
+ProgramName     2      22
+user            2       1
+

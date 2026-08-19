@@ -1,0 +1,51 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA form_data
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote form_data (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=form_data
+
+NOTE: PROC CONTENTS: OUT=DataSetVariables created with 2 variables
+NOTE: PROC CONTENTS: data=form_data obs=2 vars=2 (NOPRINT)
+NOTE: DATA DataSetVariables2
+
+
+NOTE: Read 2 rows from DataSetVariables.
+NOTE: Wrote DataSetVariables2 (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable RELABELINGSTMTS = race = "Race" subject_id = "Subject ID"
+NOTE: PROC SQL statement used.
+NOTE: DATA form_data
+
+
+NOTE: Read 2 rows from form_data.
+NOTE: Wrote form_data (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting DATASETVARIABLES (memtype=DATA).
+NOTE: Deleting DATASETVARIABLES2 (memtype=DATA).
+NOTE: 2 dataset(s) deleted.
+NOTE: PROC CONTENTS data=form_data
+
+NOTE: PROC CONTENTS: OUT=form_labels created with 2 variables
+NOTE: PROC CONTENTS: data=form_data obs=2 vars=2 (NOPRINT)
+NOTE: PROC SORT data=form_labels
+
+NOTE: Read 2 rows from form_labels.
+NOTE: Wrote form_labels (2 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=form_labels
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables

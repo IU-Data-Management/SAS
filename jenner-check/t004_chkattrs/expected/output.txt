@@ -1,0 +1,1 @@
+All variables are Consistent and Well Behaved in WORK directory

@@ -1,0 +1,27 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA patients
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote patients (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA empty_ds
+
+
+NOTE: Wrote empty_ds (0 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: patients has 5 records.
+NOTE: empty_ds has 0 records.
+NOTE: nonexistent has 0 records.
+NOTE: DATA _null_
+
+RESULT: patients=5  empty_ds=0  nonexistent=0
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

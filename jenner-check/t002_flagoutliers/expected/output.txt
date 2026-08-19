@@ -1,0 +1,9 @@
+              Records from Dataset labresults with glucose outside 1.5 standard deviation(s) from the mean
+                                                   (Grouped by site)
+
+
+subject_id  glucose  site                       DatasetName  mean_glucose    std_glucose
+----------  -------  ----  --------------------------------  ------------  -------------
+S005            250  A     labresults                               126.6  69.1722487707
+S008              5  B     labresults                                  80  42.2255846614
+

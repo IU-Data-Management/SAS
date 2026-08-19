@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_savelogloglist",
+  "source_file": "OpenLogList.sas + SaveLogList.sas",
+  "source_blob_sha": "9b4a82d4ed3f8bfa62a26953d9c32bdd81dc7156",
+  "source_commit": "e10c73eb347fa664f4d929068121a96dadc284a1",
+  "notes": "saveLogList toggles PROC PRINTTO between explicit filerefs and the default destinations; caller routes output to outlog/outlst filerefs, prints a small dataset, then restores default printto."
+}
