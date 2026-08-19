@@ -1,0 +1,13 @@
+
+      NAME  LENGTH
+----------  ------
+enrolled         8
+site_name        4
+subject_id       4
+
+site_name  subject_id  enrolled
+---------  ----------  --------
+IU         S001               1
+IU         S002               1
+Mayo       S003               0
+

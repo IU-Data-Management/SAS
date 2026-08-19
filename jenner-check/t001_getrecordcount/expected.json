@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-19T03:48:22Z",
+  "_captured_run_id": "r_27799a099eb34ea6828c38c51e2b4c36",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: patients has 5 records.",
+    "NOTE: empty_ds has 0 records.",
+    "NOTE: nonexistent has 0 records.",
+    "RESULT: patients=5  empty_ds=0  nonexistent=0"
+  ],
+  "log_does_not_contain": [
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

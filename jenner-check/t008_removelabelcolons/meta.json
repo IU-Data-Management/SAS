@@ -1,0 +1,7 @@
+{
+  "bundle": "t008_removelabelcolons",
+  "source_file": "OnCoreMacros.sas (macro RemoveLabelColons)",
+  "source_blob_sha": "7b4d1904af560e472a2697966d92a5f11efef171",
+  "source_commit": "e10c73eb347fa664f4d929068121a96dadc284a1",
+  "notes": "RemoveLabelColons strips a trailing ':' from variable labels (common in OnCore-exported forms) by generating an equality-statement LABEL block; caller runs it against a 2-variable dataset with colon-terminated labels."
+}

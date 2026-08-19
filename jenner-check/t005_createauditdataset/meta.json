@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_createauditdataset",
+  "source_file": "CreateAuditDataset.sas + GetProgramName.sas",
+  "source_blob_sha": "c521975982fdb5045d752793ba249e28ea0e5a0f",
+  "source_commit": "e10c73eb347fa664f4d929068121a96dadc284a1",
+  "notes": "CreateAuditDataset calls GetProgramName to build a one-row audit dataset (program name, timestamp, user, computer); caller invokes it directly and prints the resulting structure and values."
+}

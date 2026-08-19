@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-19T03:48:25Z",
+  "_captured_run_id": "r_9e11a675ec9c44c7932da209102b2c68",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table CHKATTRS created.",
+    "NOTE: DATA _null_ completed. Output written to FILE PRINT"
+  ],
+  "log_does_not_contain": [
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

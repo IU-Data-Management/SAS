@@ -1,0 +1,86 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library ADSLIB does not exist.
+NOTE: Library ADSLIB assigned path=./ads.
+NOTE: DATA adslib.demog
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote adslib.demog (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adslib.labs
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote adslib.labs (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library TEMPLIB assigned path=./ads.
+NOTE: PROC DATASETS library=TEMPLIB
+
+NOTE: PROC CONTENTS data=TEMPLIB._all_
+
+NOTE: PROC CONTENTS: OUT=work.tcont1 created with 5 rows from 2 datasets
+NOTE: PROC CONTENTS completed: 2 datasets in library TEMPLIB
+NOTE: DATA tcont2
+
+
+NOTE: Read 5 rows from tcont1.
+NOTE: Wrote tcont2 (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA datadictionary
+
+
+NOTE: Read 5 rows from tcont2.
+NOTE: Wrote datadictionary (5 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=datadictionary
+
+NOTE: Read 5 rows from datadictionary.
+NOTE: Wrote datadictionary (5 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA variables
+
+
+NOTE: Read 5 rows from datadictionary.
+NOTE: Wrote variables (5 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+csv
+NOTE: PROC EXPORT data=variables outfile=./dd_out.csv
+
+NOTE: Exported 5 rows to ./dd_out.csv.
+NOTE: PROC DATASETS library=WORK
+
+WARNING: File DD1.DATA does not exist.
+WARNING: File DD2.DATA does not exist.
+WARNING: File DD3.DATA does not exist.
+WARNING: File DD4.DATA does not exist.
+WARNING: File FMTOPTS1.DATA does not exist.
+WARNING: File FMTOPTS2.DATA does not exist.
+WARNING: File FMTOPTS3.DATA does not exist.
+WARNING: File FMTOPTS4.DATA does not exist.
+WARNING: File FORMATS.DATA does not exist.
+WARNING: File FORMATS1.DATA does not exist.
+NOTE: Deleting TCONT1 (memtype=DATA).
+NOTE: Deleting TCONT2 (memtype=DATA).
+NOTE: Deleting VARIABLES (memtype=DATA).
+NOTE: 3 dataset(s) deleted.
+NOTE: PROC PRINT data=datadictionary
+
+NOTE: PROC PRINT completed: 5 observations printed, 8 variables

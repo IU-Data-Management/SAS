@@ -1,0 +1,7 @@
+{
+  "bundle": "t010_createdatadictionary",
+  "source_file": "ImportMacro.sas (macro CreateDataDictionary)",
+  "source_blob_sha": "93a82367b4798cfd75be3ce0e85bae530074284e",
+  "source_commit": "e10c73eb347fa664f4d929068121a96dadc284a1",
+  "notes": "CreateDataDictionary builds a codebook (domain/variable/type/length/format/label) for every dataset in a library and exports it; caller points it at a 2-dataset mock ADS library and exports to CSV. Called with the optional domdeclocation/optionsyn args omitted, so PART 2/3 are skipped, and the housekeeping PROC DATASETS DELETE step at the end warns (not errors) on the never-created intermediate datasets -- exit_code=1 with only WARNINGs is the genuine, expected behavior of this call pattern, not a Jenner defect."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_chkattrs",
+  "source_file": "CheckAllVariablesTypeLength.sas",
+  "source_blob_sha": "31d7cd0fa07c409d27564c88407fafb2d2908b9b",
+  "source_commit": "e10c73eb347fa664f4d929068121a96dadc284a1",
+  "notes": "chkattrs macro cross-checks type/length consistency of a named variable across all datasets in a library via SASHELP.VCOLUMN; caller runs it against WORK with two mock datasets sharing a consistently-typed subject_id column."
+}

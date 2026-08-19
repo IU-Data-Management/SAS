@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_flagoutliers",
+  "source_file": "FlagOutliers.sas",
+  "source_blob_sha": "5fb778620be0a5be6b5df5627922e0aa71f8b5ea",
+  "source_commit": "e10c73eb347fa664f4d929068121a96dadc284a1",
+  "notes": "FlagOutliers reports observations beyond N standard deviations from the group mean via generated PROC SQL; caller exercises it on a 10-row mock lab-glucose dataset grouped by site, with StdDev=1.5, catching one high and one low outlier."
+}

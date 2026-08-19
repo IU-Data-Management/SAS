@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_getrecordcount",
+  "source_file": "GetRecordCount.sas",
+  "source_blob_sha": "9837984f5bfbb29b05adcc1271ca9d0c355feb4d",
+  "source_commit": "e10c73eb347fa664f4d929068121a96dadc284a1",
+  "notes": "GetRecordCount returns the observation count of a dataset (0 if it does not exist or is empty); caller exercises it against a 5-row dataset, an empty dataset, and a nonexistent dataset name."
+}

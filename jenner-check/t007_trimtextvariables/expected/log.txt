@@ -1,0 +1,137 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA study_roster
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote study_roster (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=study_roster
+
+NOTE: PROC CONTENTS: OUT=CharVar created with 2 variables
+NOTE: PROC CONTENTS: data=study_roster obs=3 vars=3 (NOPRINT)
+NOTE: DATA CharVar2
+
+
+NOTE: Read 2 rows from CharVar.
+NOTE: Wrote CharVar2 (2 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable NEWVAR = text_var_1_length=length(site_name); text_var_2_length=length(subject_id)
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable MAXVAR = max(text_var_1_length) as site_name, max(text_var_2_length) as subject_id
+NOTE: PROC SQL statement used.
+NOTE: DATA VarLen
+
+
+NOTE: Read 3 rows from study_roster.
+NOTE: Wrote VarLen (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table maxx created.
+NOTE: PROC SQL statement used.
+NOTE: PROC TRANSPOSE data=maxx
+
+NOTE: Created 2 rows.
+NOTE: Output written to /tmp/work/r_bd6552926de9434288f78033c0870290/work/2de7ae12-1c0d-4533-8ff3-260f2781e7db/maxx_t.avro.
+NOTE: DATA maxx_t2
+
+
+NOTE: Read 2 rows from maxx_t.
+NOTE: Wrote maxx_t2 (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA maxx_t3
+
+NOTE: Stream 1 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote maxx_t3 (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable NEWLEN = site_name $4 subject_id $4
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable NEWFORMAT = site_name $4. subject_id $4.
+NOTE: PROC SQL statement used.
+NOTE: PROC CONTENTS data=study_roster
+
+NOTE: PROC CONTENTS: OUT=AllVar created with 3 variables
+NOTE: PROC CONTENTS: data=study_roster obs=3 vars=3 (NOPRINT)
+NOTE: PROC SORT data=AllVar
+
+NOTE: Read 3 rows from AllVar.
+NOTE: Wrote AllVar (3 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable VARORDER = subject_id site_name enrolled
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable DSNAME = STUDY_ROSTER                    
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable DSLIB = WORK    
+NOTE: PROC SQL statement used.
+NOTE: Option VARLENCHK changed to NOWARN.
+NOTE: DATA new_formatted_inp
+
+
+NOTE: Read 3 rows from WORK.STUDY_ROSTER.
+NOTE: Wrote new_formatted_inp (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option VARLENCHK changed to WARN.
+NOTE: DATA WORK.STUDY_ROSTER
+
+
+NOTE: Read 3 rows from new_formatted_inp.
+NOTE: Wrote WORK.STUDY_ROSTER (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting CHARVAR (memtype=DATA).
+NOTE: Deleting CHARVAR2 (memtype=DATA).
+NOTE: Deleting VARLEN (memtype=DATA).
+NOTE: Deleting MAXX (memtype=DATA).
+NOTE: Deleting MAXX_T (memtype=DATA).
+NOTE: Deleting MAXX_T2 (memtype=DATA).
+NOTE: Deleting MAXX_T3 (memtype=DATA).
+NOTE: Deleting ALLVAR (memtype=DATA).
+NOTE: Deleting NEW_FORMATTED_INP (memtype=DATA).
+NOTE: 9 dataset(s) deleted.
+NOTE: PROC CONTENTS data=study_roster
+
+NOTE: PROC CONTENTS: OUT=roster_vars created with 3 variables
+NOTE: PROC CONTENTS: data=study_roster obs=3 vars=3 (NOPRINT)
+NOTE: PROC SORT data=roster_vars
+
+NOTE: Read 3 rows from roster_vars.
+NOTE: Wrote roster_vars (3 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=roster_vars
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC PRINT data=study_roster
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables

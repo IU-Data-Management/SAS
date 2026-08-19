@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref OUTLOG assigned to ./outlog.log.
+NOTE: Fileref OUTLST assigned to ./outlst.lst.
+NOTE: printto restored to default destinations.
+NOTE: DATA _null_
+
+NOTE: Reading from fileref outlst (outlst.lst)
+OUTLST_LINE: 
+OUTLST_LINE: id  value
+OUTLST_LINE: --  -----
+OUTLST_LINE:  1     10
+OUTLST_LINE:  2     20
+OUTLST_LINE:  3     30
+
+NOTE: Read 6 rows from outlst.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

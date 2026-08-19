@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-19T03:51:22Z",
+  "_captured_run_id": "r_9bf2bdd134bd45dc96bf007989526b69",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Reading from fileref outlst (outlst.lst)",
+    "OUTLST_LINE:  1     10",
+    "OUTLST_LINE:  2     20",
+    "OUTLST_LINE:  3     30"
+  ],
+  "log_does_not_contain": [
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
